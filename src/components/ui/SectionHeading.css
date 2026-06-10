@@ -1,0 +1,62 @@
+.section-heading {
+  margin-bottom: var(--space-xl);
+}
+
+.section-heading--center {
+  text-align: center;
+}
+
+.section-heading--center .section-heading__line {
+  margin: var(--space-md) auto 0;
+}
+
+.section-heading__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-sm);
+}
+
+.section-heading--light .section-heading__label {
+  color: var(--color-gold-light);
+}
+
+.section-heading__title {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-sm);
+}
+
+.section-heading--light .section-heading__title {
+  color: var(--color-white);
+}
+
+.section-heading__desc {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 540px;
+}
+
+.section-heading--center .section-heading__desc {
+  margin: 0 auto;
+}
+
+.section-heading--light .section-heading__desc {
+  color: var(--color-muted-soft);
+}
+
+.section-heading__line {
+  width: 48px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--color-gold), transparent);
+  margin-top: var(--space-md);
+}
+
+.section-heading--center .section-heading__line {
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}

@@ -1,0 +1,7 @@
+.main--default {
+  padding-top: var(--header-height);
+}
+
+.main--home {
+  padding-top: 0;
+}

@@ -1,0 +1,35 @@
+.floating-shape {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating-shape--circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 169, 98, 0.08) 0%, transparent 70%);
+  filter: blur(40px);
+}
+
+.floating-shape--ring {
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(201, 169, 98, 0.15);
+  border-radius: 50%;
+}
+
+.floating-shape--diamond {
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(201, 169, 98, 0.1);
+  transform: rotate(45deg);
+}
+
+.floating-shape--gradient {
+  width: 400px;
+  height: 400px;
+  background: conic-gradient(from 180deg, transparent, rgba(201, 169, 98, 0.05), transparent);
+  border-radius: 50%;
+  filter: blur(60px);
+}
